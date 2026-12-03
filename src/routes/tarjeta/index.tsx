@@ -40,7 +40,7 @@ function DigitalCard() {
             <p className="nb-kicker nb-brand-kicker">Ciudad de México</p>
             <img className="nb-logo" src={logo} alt="Nisado Baani – Luxury Dental" fetchPriority="high" />
             <div className="nb-gold-rule" aria-hidden="true" />
-            <h1>El arte de<br />tu sonrisa.</h1>
+            <h1>El arte de<br /> tu sonrisa.</h1>
             <p className="nb-brand-note">Odontología estética · Atención personalizada</p>
           </div>
           <span className="nb-brand-index" aria-hidden="true">N B / 01</span>
@@ -112,7 +112,7 @@ const cardStyles = `
   border-radius: 7px;
   overflow: hidden;
   box-shadow: 0 24px 80px rgba(0,0,0,.30);
-  animation: nb-card-enter .5s cubic-bezier(.22,.61,.36,1) both;
+  animation: nb-card-enter .5s cubic-bezier(.22,.61,.36,1) backwards;
 }
 .nb-digital-card .nb-brand {
   min-width: 0;
@@ -151,7 +151,7 @@ const cardStyles = `
   height: 106px;
   object-fit: contain;
   margin: 23px auto 20px;
-  animation: nb-card-reveal .65s .06s both;
+  animation: nb-card-reveal .65s .06s backwards;
 }
 .nb-digital-card .nb-gold-rule { width: 72px; height: 1px; margin: 0 auto 24px; background: var(--nb-gold); }
 .nb-digital-card h1 {
@@ -215,7 +215,7 @@ const cardStyles = `
 .nb-digital-card .nb-location .nb-map-label { color: #806128; font-size: 10.5px; font-weight: 600; letter-spacing: .01em; }
 .nb-digital-card .nb-footer { display: flex; align-items: center; justify-content: center; gap: 8px; padding-top: 19px; color: var(--nb-muted); text-align: center; font-size: 11px; }
 .nb-digital-card .nb-footer span { color: #806128; }
-.nb-digital-card .nb-actions .nb-link, .nb-digital-card .nb-location-list .nb-link { animation: nb-card-reveal .42s cubic-bezier(.22,.61,.36,1) both; }
+.nb-digital-card .nb-actions .nb-link, .nb-digital-card .nb-location-list .nb-link { animation: nb-card-reveal .42s cubic-bezier(.22,.61,.36,1) backwards; }
 .nb-digital-card .nb-actions .nb-link:nth-child(1) { animation-delay: .08s; }
 .nb-digital-card .nb-actions .nb-link:nth-child(2) { animation-delay: .12s; }
 .nb-digital-card .nb-location-list .nb-link:nth-child(1) { animation-delay: .16s; }
